@@ -1,0 +1,277 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D75C59FE-0801-43F2-A311-C35F326EE5B1}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ChickenGo</RootNamespace>
+    <AssemblyName>ChickenGo</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Dangnhap\Dangnhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dangnhap\Dangnhap.Designer.cs">
+      <DependentUpon>Dangnhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dangnhap\qldangnhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dangnhap\qldangnhap.Designer.cs">
+      <DependentUpon>qldangnhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Quản lý hóa đơn\inhd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Quản lý hóa đơn\inhd.Designer.cs">
+      <DependentUpon>inhd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\qlhd.cs" />
+    <Compile Include="Models\qlkh.cs" />
+    <Compile Include="Models\qlnv.cs" />
+    <Compile Include="Models\qltd.cs" />
+    <Compile Include="Quản lý thực đơn\themmn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Quản lý thực đơn\themmn.Designer.cs">
+      <DependentUpon>themmn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Quản lý thực đơn\suamn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Quản lý thực đơn\suamn.Designer.cs">
+      <DependentUpon>suamn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Quản lý thực đơn\timkiemn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Quản lý thực đơn\timkiemn.Designer.cs">
+      <DependentUpon>timkiemn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Quản lý khách hàng\themkh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Quản lý khách hàng\themkh.Designer.cs">
+      <DependentUpon>themkh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Quản lý khách hàng\suakh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Quản lý khách hàng\suakh.Designer.cs">
+      <DependentUpon>suakh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Quản lý khách hàng\timkiemkh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Quản lý khách hàng\timkiemkh.Designer.cs">
+      <DependentUpon>timkiemkh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Quản lý nhân viên\themnv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Quản lý nhân viên\themnv.Designer.cs">
+      <DependentUpon>themnv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Quản lý nhân viên\suanv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Quản lý nhân viên\suanv.Designer.cs">
+      <DependentUpon>suanv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Quản lý hóa đơn\tkhd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Quản lý hóa đơn\tkhd.Designer.cs">
+      <DependentUpon>tkhd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Quản lý hóa đơn\themhd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Quản lý hóa đơn\themhd.Designer.cs">
+      <DependentUpon>themhd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Trangchu\trangchunv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Trangchu\trangchunv.Designer.cs">
+      <DependentUpon>trangchunv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Trangchu\Trangchu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Trangchu\Trangchu.Designer.cs">
+      <DependentUpon>Trangchu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Quản lý thực đơn\xoamn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Quản lý thực đơn\xoamn.Designer.cs">
+      <DependentUpon>xoamn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Quản lý khách hàng\xoakh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Quản lý khách hàng\xoakh.Designer.cs">
+      <DependentUpon>xoakh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Quản lý nhân viên\xoanv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Quản lý nhân viên\xoanv.Designer.cs">
+      <DependentUpon>xoanv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Quản lý hóa đơn\xoahd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Quản lý hóa đơn\xoahd.Designer.cs">
+      <DependentUpon>xoahd.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Dangnhap\Dangnhap.resx">
+      <DependentUpon>Dangnhap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dangnhap\qldangnhap.resx">
+      <DependentUpon>qldangnhap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Quản lý hóa đơn\inhd.resx">
+      <DependentUpon>inhd.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Quản lý hóa đơn\themhd.resx">
+      <DependentUpon>themhd.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Quản lý thực đơn\suamn.resx">
+      <DependentUpon>suamn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Quản lý thực đơn\themmn.resx">
+      <DependentUpon>themmn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Quản lý thực đơn\timkiemn.resx">
+      <DependentUpon>timkiemn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Quản lý khách hàng\themkh.resx">
+      <DependentUpon>themkh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Quản lý khách hàng\suakh.resx">
+      <DependentUpon>suakh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Quản lý khách hàng\timkiemkh.resx">
+      <DependentUpon>timkiemkh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Quản lý nhân viên\themnv.resx">
+      <DependentUpon>themnv.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Quản lý nhân viên\suanv.resx">
+      <DependentUpon>suanv.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Quản lý hóa đơn\tkhd.resx">
+      <DependentUpon>tkhd.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Trangchu\trangchunv.resx">
+      <DependentUpon>trangchunv.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Trangchu\Trangchu.resx">
+      <DependentUpon>Trangchu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Quản lý thực đơn\xoamn.resx">
+      <DependentUpon>xoamn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Quản lý khách hàng\xoakh.resx">
+      <DependentUpon>xoakh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Quản lý nhân viên\xoanv.resx">
+      <DependentUpon>xoanv.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Quản lý hóa đơn\xoahd.resx">
+      <DependentUpon>xoahd.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2021-09-22 215808.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\preview.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2021-09-22 223326.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2021-09-22 223602.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\72f10c6a6d80e97325ae8c1f59507e81.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\510fb9183f1698bf2724cf80f541c3c4.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ga-ran1-600x439.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\a7741545c6961f69722964e0364c4a6e.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\e9f8bbee45c8764f028654ab7af26ba3.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
